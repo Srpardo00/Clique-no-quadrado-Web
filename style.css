@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #222;
+    color: #fff;
+    padding: 20px;
+}
+
+#playerSetup {
+    margin-bottom: 12px;
+}
+
+#playerSetup input {
+    padding: 8px;
+    font-size: 16px;
+    width: 200px;
+}
+
+#playerSetup button {
+    padding: 8px 12px;
+    font-size: 16px;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+.statusRow {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 12px 0;
+    align-items: center;
+}
+
+#gameArea {
+    position: relative;
+    margin: 20px auto;
+    width: 500px;
+    height: 400px;
+    background-color: #333;
+    border: 2px solid #fff;
+    overflow: hidden;
+}
+
+.square {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Ranking */
+#leaderboard {
+    list-style: none;
+    padding: 0;
+    width: 360px;
+    margin: 12px auto;
+    text-align: left;
+}
+
+#leaderboard li {
+    background: #444;
+    color: #fff;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* animação placar */
+@keyframes bounce {
+    0% { transform: scale(1); color: #fff; }
+    50% { transform: scale(1.4); color: #0f0; }
+    100% { transform: scale(1); color: #fff; }
+}
+.score-animate { animation: bounce 0.25s ease; }

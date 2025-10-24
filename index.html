@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pegue o Quadrado - Multiplayer Rank</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<h1>Pegue o Quadrado!</h1>
+
+<div id="playerSetup">
+    <label for="playerName" style="display:none;">Nome do jogador</label>
+    <input type="text" id="playerName" placeholder="Digite seu nome" />
+    <button id="startGame">Começar</button>
+</div>
+
+<div class="statusRow">
+    <p>Tempo: <span id="timer">01:00</span></p>
+    <p>Pontos: <span id="score">0</span></p>
+</div>
+
+<div id="gameArea"></div>
+
+<h2>🏆 Ranking Global (Top 10)</h2>
+<ul id="leaderboard"></ul>
+
+<!-- Firebase SDKs e script principal -->
+<script type="module" src="script.js"></script>
+</body>
+</html>
